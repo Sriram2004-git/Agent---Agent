@@ -1,0 +1,902 @@
+[
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-01",
+    "max_temp_c": 29,
+    "min_temp_c": 16,
+    "humidity_percent": 42,
+    "precipitation_mm": 0.0,
+    "description": "Clear skies",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-02",
+    "max_temp_c": 30,
+    "min_temp_c": 17,
+    "humidity_percent": 44,
+    "precipitation_mm": 0.0,
+    "description": "Sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-03",
+    "max_temp_c": 31,
+    "min_temp_c": 18,
+    "humidity_percent": 46,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-04",
+    "max_temp_c": 32,
+    "min_temp_c": 16,
+    "humidity_percent": 48,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-05",
+    "max_temp_c": 33,
+    "min_temp_c": 17,
+    "humidity_percent": 50,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-06",
+    "max_temp_c": 29,
+    "min_temp_c": 18,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Clear skies",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-07",
+    "max_temp_c": 30,
+    "min_temp_c": 16,
+    "humidity_percent": 54,
+    "precipitation_mm": 0.0,
+    "description": "Sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-08",
+    "max_temp_c": 31,
+    "min_temp_c": 17,
+    "humidity_percent": 56,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-09",
+    "max_temp_c": 32,
+    "min_temp_c": 17,
+    "humidity_percent": 42,
+    "precipitation_mm": 0.5,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-10",
+    "max_temp_c": 33,
+    "min_temp_c": 15,
+    "humidity_percent": 44,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-11",
+    "max_temp_c": 28,
+    "min_temp_c": 16,
+    "humidity_percent": 46,
+    "precipitation_mm": 0.0,
+    "description": "Clear skies",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-12",
+    "max_temp_c": 29,
+    "min_temp_c": 17,
+    "humidity_percent": 48,
+    "precipitation_mm": 0.0,
+    "description": "Sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-13",
+    "max_temp_c": 30,
+    "min_temp_c": 15,
+    "humidity_percent": 50,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-14",
+    "max_temp_c": 31,
+    "min_temp_c": 16,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-15",
+    "max_temp_c": 32,
+    "min_temp_c": 17,
+    "humidity_percent": 54,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-16",
+    "max_temp_c": 28,
+    "min_temp_c": 15,
+    "humidity_percent": 56,
+    "precipitation_mm": 0.0,
+    "description": "Clear skies",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-17",
+    "max_temp_c": 29,
+    "min_temp_c": 15,
+    "humidity_percent": 42,
+    "precipitation_mm": 0.0,
+    "description": "Sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-18",
+    "max_temp_c": 30,
+    "min_temp_c": 16,
+    "humidity_percent": 44,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-19",
+    "max_temp_c": 31,
+    "min_temp_c": 14,
+    "humidity_percent": 46,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-20",
+    "max_temp_c": 32,
+    "min_temp_c": 15,
+    "humidity_percent": 48,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-21",
+    "max_temp_c": 27,
+    "min_temp_c": 16,
+    "humidity_percent": 50,
+    "precipitation_mm": 0.0,
+    "description": "Clear skies",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-22",
+    "max_temp_c": 28,
+    "min_temp_c": 14,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.5,
+    "description": "Sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-23",
+    "max_temp_c": 29,
+    "min_temp_c": 15,
+    "humidity_percent": 54,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-24",
+    "max_temp_c": 30,
+    "min_temp_c": 16,
+    "humidity_percent": 56,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-25",
+    "max_temp_c": 31,
+    "min_temp_c": 13,
+    "humidity_percent": 42,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-26",
+    "max_temp_c": 27,
+    "min_temp_c": 14,
+    "humidity_percent": 44,
+    "precipitation_mm": 0.0,
+    "description": "Clear skies",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-27",
+    "max_temp_c": 28,
+    "min_temp_c": 15,
+    "humidity_percent": 46,
+    "precipitation_mm": 0.0,
+    "description": "Sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-28",
+    "max_temp_c": 29,
+    "min_temp_c": 13,
+    "humidity_percent": 48,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-29",
+    "max_temp_c": 30,
+    "min_temp_c": 14,
+    "humidity_percent": 50,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Jaipur",
+    "date": "2026-11-30",
+    "max_temp_c": 31,
+    "min_temp_c": 15,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-01",
+    "max_temp_c": 27,
+    "min_temp_c": 18,
+    "humidity_percent": 62,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-02",
+    "max_temp_c": 27,
+    "min_temp_c": 19,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and breezy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-03",
+    "max_temp_c": 29,
+    "min_temp_c": 20,
+    "humidity_percent": 66,
+    "precipitation_mm": 0.0,
+    "description": "Passing showers",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-04",
+    "max_temp_c": 29,
+    "min_temp_c": 18,
+    "humidity_percent": 68,
+    "precipitation_mm": 0.0,
+    "description": "Scattered clouds",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-05",
+    "max_temp_c": 27,
+    "min_temp_c": 19,
+    "humidity_percent": 70,
+    "precipitation_mm": 2.5,
+    "description": "Mild and overcast",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-06",
+    "max_temp_c": 27,
+    "min_temp_c": 20,
+    "humidity_percent": 72,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-07",
+    "max_temp_c": 29,
+    "min_temp_c": 18,
+    "humidity_percent": 74,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and breezy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-08",
+    "max_temp_c": 29,
+    "min_temp_c": 19,
+    "humidity_percent": 62,
+    "precipitation_mm": 0.0,
+    "description": "Passing showers",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-09",
+    "max_temp_c": 27,
+    "min_temp_c": 20,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Scattered clouds",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-10",
+    "max_temp_c": 27,
+    "min_temp_c": 18,
+    "humidity_percent": 66,
+    "precipitation_mm": 0.0,
+    "description": "Mild and overcast",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-11",
+    "max_temp_c": 29,
+    "min_temp_c": 19,
+    "humidity_percent": 68,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-12",
+    "max_temp_c": 29,
+    "min_temp_c": 20,
+    "humidity_percent": 70,
+    "precipitation_mm": 0.8,
+    "description": "Pleasant and breezy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-13",
+    "max_temp_c": 27,
+    "min_temp_c": 18,
+    "humidity_percent": 72,
+    "precipitation_mm": 0.0,
+    "description": "Passing showers",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-14",
+    "max_temp_c": 27,
+    "min_temp_c": 19,
+    "humidity_percent": 74,
+    "precipitation_mm": 0.0,
+    "description": "Scattered clouds",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-15",
+    "max_temp_c": 29,
+    "min_temp_c": 20,
+    "humidity_percent": 62,
+    "precipitation_mm": 2.5,
+    "description": "Mild and overcast",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-16",
+    "max_temp_c": 29,
+    "min_temp_c": 17,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-17",
+    "max_temp_c": 27,
+    "min_temp_c": 18,
+    "humidity_percent": 66,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and breezy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-18",
+    "max_temp_c": 27,
+    "min_temp_c": 19,
+    "humidity_percent": 68,
+    "precipitation_mm": 0.0,
+    "description": "Passing showers",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-19",
+    "max_temp_c": 29,
+    "min_temp_c": 17,
+    "humidity_percent": 70,
+    "precipitation_mm": 0.0,
+    "description": "Scattered clouds",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-20",
+    "max_temp_c": 29,
+    "min_temp_c": 18,
+    "humidity_percent": 72,
+    "precipitation_mm": 0.0,
+    "description": "Mild and overcast",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-21",
+    "max_temp_c": 27,
+    "min_temp_c": 19,
+    "humidity_percent": 74,
+    "precipitation_mm": 0.8,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-22",
+    "max_temp_c": 27,
+    "min_temp_c": 17,
+    "humidity_percent": 62,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and breezy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-23",
+    "max_temp_c": 29,
+    "min_temp_c": 18,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Passing showers",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-24",
+    "max_temp_c": 29,
+    "min_temp_c": 19,
+    "humidity_percent": 66,
+    "precipitation_mm": 0.0,
+    "description": "Scattered clouds",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-25",
+    "max_temp_c": 27,
+    "min_temp_c": 17,
+    "humidity_percent": 68,
+    "precipitation_mm": 0.0,
+    "description": "Mild and overcast",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-26",
+    "max_temp_c": 27,
+    "min_temp_c": 18,
+    "humidity_percent": 70,
+    "precipitation_mm": 2.5,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-27",
+    "max_temp_c": 29,
+    "min_temp_c": 19,
+    "humidity_percent": 72,
+    "precipitation_mm": 0.0,
+    "description": "Pleasant and breezy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-28",
+    "max_temp_c": 29,
+    "min_temp_c": 17,
+    "humidity_percent": 74,
+    "precipitation_mm": 0.0,
+    "description": "Passing showers",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-29",
+    "max_temp_c": 27,
+    "min_temp_c": 18,
+    "humidity_percent": 62,
+    "precipitation_mm": 0.0,
+    "description": "Scattered clouds",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Bengaluru",
+    "date": "2026-11-30",
+    "max_temp_c": 27,
+    "min_temp_c": 19,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Mild and overcast",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-01",
+    "max_temp_c": 28,
+    "min_temp_c": 15,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-02",
+    "max_temp_c": 29,
+    "min_temp_c": 16,
+    "humidity_percent": 55,
+    "precipitation_mm": 0.0,
+    "description": "Cool and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-03",
+    "max_temp_c": 30,
+    "min_temp_c": 15,
+    "humidity_percent": 58,
+    "precipitation_mm": 0.0,
+    "description": "Misty morning, clear afternoon",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-04",
+    "max_temp_c": 28,
+    "min_temp_c": 16,
+    "humidity_percent": 61,
+    "precipitation_mm": 0.0,
+    "description": "Crisp autumn air",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-05",
+    "max_temp_c": 29,
+    "min_temp_c": 15,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-06",
+    "max_temp_c": 30,
+    "min_temp_c": 16,
+    "humidity_percent": 67,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-07",
+    "max_temp_c": 28,
+    "min_temp_c": 14,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Cool and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-08",
+    "max_temp_c": 28,
+    "min_temp_c": 15,
+    "humidity_percent": 55,
+    "precipitation_mm": 0.0,
+    "description": "Misty morning, clear afternoon",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-09",
+    "max_temp_c": 29,
+    "min_temp_c": 14,
+    "humidity_percent": 58,
+    "precipitation_mm": 0.0,
+    "description": "Crisp autumn air",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-10",
+    "max_temp_c": 27,
+    "min_temp_c": 15,
+    "humidity_percent": 61,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-11",
+    "max_temp_c": 28,
+    "min_temp_c": 14,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-12",
+    "max_temp_c": 29,
+    "min_temp_c": 15,
+    "humidity_percent": 67,
+    "precipitation_mm": 0.0,
+    "description": "Cool and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-13",
+    "max_temp_c": 27,
+    "min_temp_c": 13,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Misty morning, clear afternoon",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-14",
+    "max_temp_c": 28,
+    "min_temp_c": 14,
+    "humidity_percent": 55,
+    "precipitation_mm": 0.0,
+    "description": "Crisp autumn air",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-15",
+    "max_temp_c": 28,
+    "min_temp_c": 13,
+    "humidity_percent": 58,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-16",
+    "max_temp_c": 26,
+    "min_temp_c": 14,
+    "humidity_percent": 61,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-17",
+    "max_temp_c": 27,
+    "min_temp_c": 13,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Cool and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-18",
+    "max_temp_c": 28,
+    "min_temp_c": 14,
+    "humidity_percent": 67,
+    "precipitation_mm": 0.0,
+    "description": "Misty morning, clear afternoon",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-19",
+    "max_temp_c": 26,
+    "min_temp_c": 12,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Crisp autumn air",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-20",
+    "max_temp_c": 27,
+    "min_temp_c": 13,
+    "humidity_percent": 55,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-21",
+    "max_temp_c": 28,
+    "min_temp_c": 12,
+    "humidity_percent": 58,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-22",
+    "max_temp_c": 25,
+    "min_temp_c": 13,
+    "humidity_percent": 61,
+    "precipitation_mm": 0.0,
+    "description": "Cool and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-23",
+    "max_temp_c": 26,
+    "min_temp_c": 12,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Misty morning, clear afternoon",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-24",
+    "max_temp_c": 27,
+    "min_temp_c": 13,
+    "humidity_percent": 67,
+    "precipitation_mm": 0.0,
+    "description": "Crisp autumn air",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-25",
+    "max_temp_c": 25,
+    "min_temp_c": 11,
+    "humidity_percent": 52,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-26",
+    "max_temp_c": 26,
+    "min_temp_c": 12,
+    "humidity_percent": 55,
+    "precipitation_mm": 0.0,
+    "description": "Hazy sunshine",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-27",
+    "max_temp_c": 27,
+    "min_temp_c": 11,
+    "humidity_percent": 58,
+    "precipitation_mm": 0.0,
+    "description": "Cool and sunny",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-28",
+    "max_temp_c": 25,
+    "min_temp_c": 12,
+    "humidity_percent": 61,
+    "precipitation_mm": 0.0,
+    "description": "Misty morning, clear afternoon",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-29",
+    "max_temp_c": 25,
+    "min_temp_c": 11,
+    "humidity_percent": 64,
+    "precipitation_mm": 0.0,
+    "description": "Crisp autumn air",
+    "data_type": "synthetic"
+  },
+  {
+    "destination": "Delhi",
+    "date": "2026-11-30",
+    "max_temp_c": 26,
+    "min_temp_c": 12,
+    "humidity_percent": 67,
+    "precipitation_mm": 0.0,
+    "description": "Partly cloudy",
+    "data_type": "synthetic"
+  }
+]
