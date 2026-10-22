@@ -89,16 +89,39 @@ Before running the project locally, verify the following prerequisites:
 
 ---
 
-## Project Structure
+## Live Testing & Diagnostics
 
-```text
-.
-├── orchestrator/                 # Orchestrator service & Agent Registry
-│   ├── __init__.py
-│   ├── config.py                 # Pydantic Settings & environment variables
-│   ├── dispatcher.py             # A2A JSON-RPC client dispatcher
-│   ├── main.py                   # Orchestrator FastAPI application (Port 8000)
-│   ├── planner.py                # Gemini-driven PlanningFlow & synthesis
+The project includes live integration tests and diagnostic tools to verify connectivity with external APIs (Google Calendar, Airbnb, Gemini).
+
+### ⚠️ Important Warnings
+- **Real API Calls**: Live tests and tools make actual network requests to external providers.
+- **Costs**: Depending on your API plan, these calls may incur costs.
+- **Side Effects**: Live calendar tests create and then delete temporary events in your primary calendar.
+
+### Running Live Tests
+Live tests are disabled by default to prevent accidental API usage. To run them:
+1. Ensure your `.env` file contains the required keys (`GEMINI_API_KEY`, `AIRBNB_MCP_API_KEY`, etc.).
+2. Execute the tests with the `RUN_LIVE_CALENDAR_TESTS` environment variable:
+   ```powershell
+   $env:RUN_LIVE_CALENDAR_TESTS=1
+   uv run pytest tests/live_calendar_test.py
+   ```
+3. For other live smoke tests:
+   ```powershell
+   uv run python -m tests.live_gemini_test
+   uv run python tests/integration_live.py
+   ```
+
+### Diagnostic Tools
+Useful scripts for debugging and exploring API capabilities are located in the `tools/` directory:
+- `discover_airbnb_tools.py`: Lists available tools from the Airbnb MCP server.
+- `live_hotel_search.py`: Executes a direct search via the Hotel Agent.
+- `verify_live_search.py`: Performs a full-stack smoke test from Orchestrator to Agents.
+
+Run them using:
+```powershell
+uv run python tools/<script_name>.py
+```ain.py                   # Orchestrator FastAPI application (Port 8000)│   ├── planner.py                # Gemini-driven PlanningFlow & synthesis
 │   ├── proposals.py              # Calendar Proposal store & two-stage safety gating
 │   ├── registry.py               # In-memory A2A Agent Card registry
 │   └── schemas.py                # PlanRequest, PlanResponse, Calendar schemas
