@@ -18,7 +18,7 @@ class PlanningFlow:
     def __init__(self, registry: AgentRegistry, llm_client: GeminiClient):
         self.registry = registry
         self.llm_client = llm_client
-        self.supported_capabilities = {"weather-lookup", "accommodation-search"}
+        self.supported_capabilities = {"weather-lookup", "accommodation-search", "calendar-scheduling"}
 
     async def plan(self, req: PlanRequest) -> PlanResponse:
         # 1. Determine required capabilities using LLM
@@ -31,12 +31,18 @@ class PlanningFlow:
         contributions = {}
         for cap in validated_caps:
             try:
-                # Reuse the existing dispatch logic
+                # Construct delegation request
+                # For calendar-scheduling, we must provide a summary.
+                summary = None
+                if cap == "calendar-scheduling":
+                    summary = f"Trip to {req.destination}"
+
                 delegate_req = DelegateRequest(
                     destination=req.destination,
                     start_date=req.start_date,
                     end_date=req.end_date,
                     capability=cap,
+                    summary=summary,
                 )
                 resp = await dispatch(delegate_req, self.registry)
                 contributions[cap] = resp.result
@@ -58,7 +64,7 @@ class PlanningFlow:
         # If requested_services is provided, we can use it as a hint or override
         if req.requested_services:
             # Map simple names to capabilities
-            mapping = {"hotel": "accommodation-search", "weather": "weather-lookup"}
+            mapping = {"hotel": "accommodation-search", "weather": "weather-lookup", "calendar": "calendar-scheduling"}
 
             # Validate that all requested services are supported
             for s in req.requested_services:
@@ -71,7 +77,7 @@ class PlanningFlow:
             f"Analyze this travel request: Destination={req.destination}, "
             f"Dates={req.start_date} to {req.end_date}. "
             "Which of these capabilities are needed: "
-            "['weather-lookup', 'accommodation-search']? "
+            "['weather-lookup', 'accommodation-search', 'calendar-scheduling']? "
             "Return ONLY a comma-separated list of the capability IDs."
         )
 
