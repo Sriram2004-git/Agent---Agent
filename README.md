@@ -718,3 +718,6 @@ uv run python -m tests.integration_live
 - **Synthetic weather data**: The weather dataset covers only Jaipur, Bengaluru, and Delhi for November 1–30, 2026. Dates or cities outside this range return no data.
 - **No flight or transport booking**: The system does not implement flight search, car rental, or tour reservation.
 - **Hotel listings are suggestions only**: Accommodation results from the Airbnb MCP are live search results, not confirmed reservations. The Calendar event description explicitly labels them as suggestions.
+
+
+## Test branch initial commit
